@@ -1,0 +1,19 @@
+{
+  "name": "lote_artes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1"
+  }
+}

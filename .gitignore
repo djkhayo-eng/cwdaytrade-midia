@@ -1,1 +1,6 @@
 __pycache__/
+node_modules/
+pipeline/lote_artes/bg/
+pipeline/lote_artes/out/
+pipeline/lote_artes/out2/
+pipeline/lote_artes/tmp*.html
